@@ -1,0 +1,13 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "post": {
+      ".read": true,
+      "$postId": {
+        ".write": true,
+        ".validate": "newData.hasChildren(['title', 'location'])"
+      }
+    }
+  }
+}

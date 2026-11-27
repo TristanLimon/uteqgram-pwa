@@ -1,0 +1,67 @@
+#create-post {
+    z-index: 1001;
+    position: fixed;
+    width: 100%;
+    min-height: 100vh;
+    overflow: scroll;
+    bottom: 0;
+    top: 56px;
+    background: white;
+    text-align: center;
+    display: none;
+}
+
+.main-image {
+    max-width: 100%;
+    margin: auto;
+    display: block;
+}
+
+.floating-button {
+    z-index: 1000;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    padding: 30px;
+}
+
+.input-section {
+    display: block;
+    margin: 10px auto;
+}
+
+.shared-moment-card.mdl-card {
+    margin: 10px auto;
+}
+/* Cámara (DE) */
+#camera-area {
+    margin: 10px auto;
+    max-width: 360px;
+}
+
+#player,
+#canvas {
+    display: none;
+    width: 100%;
+    max-width: 360px;
+    border-radius: 8px;
+    background: #000;
+    margin: 0 auto 8px;
+}
+
+#retake-btn,
+#capture-btn {
+    display: none;
+    margin: 4px;
+}
+
+#pick-image {
+    display: none;
+    margin: 8px auto;
+}
+
+#pick-image label {
+    display: block;
+    margin-bottom: 4px;
+    color: #555;
+}

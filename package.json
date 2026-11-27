@@ -1,0 +1,16 @@
+{
+  "name": "proyecto_del_curso",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "http-server public -a localhost -p 8080 -c-1",
+    "test": "node --check public/sw.js && node --check public/src/js/app.js && node --check public/src/js/feed.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

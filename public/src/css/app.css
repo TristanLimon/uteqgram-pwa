@@ -1,0 +1,11 @@
+.text-center {
+    text-align: center;
+}
+
+.drawer-option {
+    padding: 16px;
+}
+body {font-family: Arial, sans-serif;}
+.moment-card {max-width: 600px; margin: 16px auto; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px #0003;}
+.moment-card h3 {font-size: 22px; margin: 0 0 8px;}
+.page-content {padding: 16px;}

@@ -1,0 +1,9 @@
+node_modules/
+.firebase/
+*.log
+.DS_Store
+
+# Respaldos e imágenes sueltas que no son parte de la app
+_imagenes_originales/
+/image.png
+/image copy.png
