@@ -259,7 +259,7 @@ form.addEventListener('submit', function (event) {
   event.preventDefault();
 
   if (titleInput.value.trim() === '' || locationInput.value.trim() === '') {
-    alert('Please enter valid data!');
+    alert('Escribe un título y una ubicación.');
     return;
   }
 
@@ -292,7 +292,7 @@ form.addEventListener('submit', function (event) {
               showToast(snackbarContainer, { message: 'Enviando tu post...' });
               return syncPendingPosts();
             }
-            showToast(snackbarContainer, { message: 'Your Post was saved for syncing!' });
+            showToast(snackbarContainer, { message: 'Sin internet: tu post se enviará al reconectarte' });
           })
           .catch(function (err) {
             console.log(err);
